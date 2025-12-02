@@ -1,1 +1,1 @@
-MiniProj
+MiniProj - ClauseClarity
